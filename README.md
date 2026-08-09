@@ -1,8 +1,8 @@
-# Web Projects - Internal Partical
+# Web Projects 
 
 ## About
 This repo contains my early HTML & CSS projects from when I started learning web development.
-The main file `project.html` is a [add what it is: Landing page / Portfolio / Form etc]
+The main file `project.html` is a landing page built with HIML & CSS
 
 ## Tech Stack
 - HTML5
